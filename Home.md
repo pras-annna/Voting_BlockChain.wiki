@@ -1,5 +1,5 @@
-Welcome to the Voting_BlockChain wiki!
-This is Collaborative project done within 12hr with a team with [Srinivasan](https://github.com/Srini-23) and [Dharshna](https://github.com/Dharshna2805))
+Welcome to the Secure Voting with BlockChain !
+This is Collaborative project done within 12hr as team with [Srinivasan](https://github.com/Srini-23) and [Dharshna](https://github.com/Dharshna2805))
 
 # Blockchain-Based Voting System
 
@@ -34,23 +34,15 @@ This project demonstrates the implementation of a blockchain-based voting system
 4. *Counting Votes and Determining Winner*: The system counts the votes and determines the winner. The results are saved to an Excel file.
 
 ## Installation
-### Dependencies
+### Dependencies(Make sure these modules are made avaialable)
 - OpenCV
 - Pyzbar
 - Pandas
 - Openpyxl
 
-Install the dependencies using pip:
-bash
-pip install opencv-python pyzbar pandas openpyxl
-
-
 ## Running the System
 1. Ensure that the voter.xlsx file is in the same directory as the script and contains the voter records.
-2. Run the script:
-bash
-python blockchain_voting_system.py
-
+2. Run the script
 3. Follow the prompts to authenticate voters and cast votes.
 
 ## Conclusion
