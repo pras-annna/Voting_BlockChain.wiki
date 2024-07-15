@@ -1,4 +1,5 @@
 Welcome to the Voting_BlockChain wiki!
+This is Collaborative project done within 12hr with a team with Srinivasan(@Srini-23) and Dharshna(@Dharshna2805)
 
 # Blockchain-Based Voting System
 
@@ -54,3 +55,4 @@ python blockchain_voting_system.py
 
 ## Conclusion
 This project demonstrates a secure and transparent voting system using blockchain technology. By incorporating QR code authentication and Excel integration, it ensures that only registered voters can participate, and their votes are securely recorded and counted. This approach enhances the integrity and trustworthiness of the voting process.
+
