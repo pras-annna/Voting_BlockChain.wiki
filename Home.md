@@ -1,5 +1,5 @@
 Welcome to the Voting_BlockChain wiki!
-This is Collaborative project done within 12hr with a team with Srinivasan(@Srini-23) and Dharshna([Dharshna2805](https://github.com/Dharshna2805))
+This is Collaborative project done within 12hr with a team with Srinivasan https://github.com/Srini-23 and Dharshna([Dharshna2805](https://github.com/Dharshna2805))
 
 # Blockchain-Based Voting System
 
